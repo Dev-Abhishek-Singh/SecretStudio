@@ -59,7 +59,7 @@ services:
     restart: unless-stopped
     # Bind only to localhost so only Caddy on the VPS can reach Next.js.
     ports:
-      - "127.0.0.1:3000:3000"
+      - "127.0.0.1:3005:3000"
     environment:
       NODE_ENV: production
       BACKEND_URL: http://backend:8000
